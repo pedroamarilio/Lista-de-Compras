@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lilita+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lc.css">
+    <title>Lista de Compras</title>
+</head>
+
+<body>
+    <header>
+        <h1>Lista de Compras</h1>
+        <h3 id="contador">0 itens</h3>
+    </header>
+
+    <section id="geral">
+        <section id="listatela" id="ativo" class="lista">
+            <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/all-3/shopping-cart-9xhllmo2cb79djc9j7b5kb.png/shopping-cart-pe974q2wd8bzu5cueg3qr.png?_a=DATAiZAAZAA0" width="200"> 
+            <h1>Sua lista está vazia.</h1>
+            <h4>Você ainda não adicionou nenhum item à lista. Clique em adicionar para colocar um item na lista.</h4>
+        </section>
+        <section class="lista_factual">
+
+        </section>
+        <section id="buttons">
+            <button id="addbutton" class="botao"> + Adicionar item</button>
+            <button id="clearbutton" class="botao">× Limpar lista</button>
+        </section>
+        
+    </section>
+    <div id="overlay" class="overlay">
+        <div id="menuflutuante" class="menuflutuante">
+            <h2>Adicionar item</h2>
+            <input type="text" id="item_input" maxlength="20" placeholder="Digite o nome do item">
+            <input type="text" id="qtt_input" maxlength="20" placeholder="Quantidade do item (ex.: 2, 3, 500g...)">
+            <div class="menubuttons">
+                <button id="confirmbutton" class="botao">Confirmar</button>
+                <button id="cancelbutton" class="botao">Cancelar</button>
+            </div>
+        </div>
+    </div>
+    <script src="script_lc.js"></script>
+</body>
+</html>
